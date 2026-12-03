@@ -6,14 +6,14 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 /**
- * Starter test suite for Step 1.
- * 
- * In Step 1, students will complete these tests to verify:
+ * Test suite for Step 1: constructors, classification and copy behavior.
+ *
+ * In Step 1, these tests verify:
  * - Default, 1-param, and 3-param constructors
  * - isEquilateral(), isIsosceles(), and isScalene() classification
  * - Independent copy() cloning behavior
- * 
- * @author mdixon (adapted by Sudan Pudasaini)
+ *
+ * @author mdixon (adapted by Sudan Pudasaini), completed by Dipanka
  */
 @DisplayName("Step 1: Triangle Classification & Construction Tests")
 public class Step1TriangleClassificationTest {
